@@ -1,0 +1,9 @@
+Add this to routes/console.php in your Laravel project (keep what is already there):
+
+    use Illuminate\Support\Facades\Schedule;
+
+    Schedule::command('vedit:close-stale-jobs')->everyTenMinutes();
+
+Then make your server run Laravel's scheduler every minute (cPanel > Cron Jobs, or crontab -e):
+
+    * * * * * cd /path/to/vedit-api && php artisan schedule:run >> /dev/null 2>&1

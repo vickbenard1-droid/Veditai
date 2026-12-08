@@ -1,0 +1,8 @@
+# Add these lines to your .env file
+PAYSTACK_SECRET_KEY=sk_test_xxxxxxxx
+PAYSTACK_CALLBACK_URL=https://yourwebsite.com/thanks
+PAYSTACK_PLAN_MONTHLY=PLN_xxxxxxxx
+PAYSTACK_PLAN_YEARLY=PLN_xxxxxxxx
+AI_API_KEY=your_ai_provider_key
+AI_MODEL=claude-sonnet-5-5
+TRIAL_CREDITS=3
